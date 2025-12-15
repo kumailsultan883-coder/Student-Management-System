@@ -1,0 +1,5 @@
+RollNo,Name,ProgrammingFundamentals,ICT,FunctionalEnglish,Sociology,Civics,IslamicStudies
+2025032,kumail Sultan,85.5,78.0,92.0,88.5,75.0,90.0
+2025013,Syed Bilal,90.0,85.5,88.0,92.0,80.0,87.5
+2024025,Afraz Ali Shah,,92.0,,,,
+2025055,Wasif Ali Shah,80.0,,,,,

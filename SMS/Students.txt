@@ -1,0 +1,8 @@
+2025032,Kumail Sultan,kumail@gmail.com,pass123,4.0,30,28
+2025013,Syed Bilal,bilal@gmail.com,student420,4.0,30,25
+2025055,Wasif Ali Shah,wasif@gmail.com,mypass789,3.2,30,30
+2024004,David Wilson,david@gmail.com,secure321,4.0,30,27
+2024005,Emma Brown,emma@gmail.com,password999,4.0,30,29
+2024025,Afraz Ali Shah,afrazshah06@gmail.com,afraz123,4.0,89,81
+343,Aizaz ali shah,aizaz@gmail.com,aizaz123,3.5,30,29
+765,sds,hred@gmail.com,,3,54,34
